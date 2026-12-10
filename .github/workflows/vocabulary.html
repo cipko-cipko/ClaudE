@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Словник — EnglishStart</title>
+<meta name="description" content="Тренажер слів англійської мови: флеш-картки зі словами, перекладом та прикладами." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти до основного контенту</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Основна навігація">
+    <a class="logo" href="index.html">
+      <svg class="crest" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1"/>
+        <path d="M16 11.2c-1.9-1.7-4.4-2.4-7-2.2v9.8c2.6-.2 5.1.5 7 2.2 1.9-1.7 4.4-2.4 7-2.2V9c-2.6-.2-5.1.5-7 2.2z" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M16 11.2v9.8" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      EnglishStart
+    </a>
+    <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lessons.html">Уроки</a></li>
+      <li><a href="vocabulary.html">Словник</a></li>
+      <li><a href="tests.html">Тест</a></li>
+      <li><a href="forum.html">Відгуки</a></li>
+      <li><a href="about.html">Про сайт</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="container">
+    <section>
+      <h1 class="section-title">Тренажер слів</h1>
+      <p class="section-lead">Натисніть на картку, щоб побачити переклад і приклад речення. Кнопка «Я знаю це слово» рахує ваш прогрес — він зберігається у вашому браузері.</p>
+
+      <div class="trainer">
+        <div class="progress-bar-track" aria-hidden="true">
+          <div class="progress-bar-fill" id="progressFill"></div>
+        </div>
+        <p class="stat-line" id="statLine">Вивчено: 0 / 0</p>
+
+        <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Натисніть, щоб перевернути картку">
+          <div class="flashcard-inner">
+            <div class="flashcard-face front">
+              <span class="flashcard-sub">Слово</span>
+              <span class="flashcard-word" id="wordFront">...</span>
+              <span class="flashcard-hint">Натисніть, щоб перевернути</span>
+            </div>
+            <div class="flashcard-face back">
+              <span class="flashcard-sub">Переклад</span>
+              <span class="flashcard-word" id="wordBack">...</span>
+              <p class="example" id="wordExample"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="trainer-controls">
+          <button id="prevBtn" type="button">Назад</button>
+          <button id="knowBtn" type="button" class="primary">Я знаю це слово</button>
+          <button id="nextBtn" type="button">Далі</button>
+          <button id="shuffleBtn" type="button">Перемішати</button>
+          <button id="resetBtn" type="button">Скинути прогрес</button>
+        </div>
+      </div>
+
+      <p style="margin-top:32px; text-align:center;">
+        <a class="btn btn-outline" href="tests.html">Наступний крок: тест</a>
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EnglishStart — навчальний проєкт для практичної роботи. Розміщено на GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/vocabulary.js"></script>
+</body>
+</html>

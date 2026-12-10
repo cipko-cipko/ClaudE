@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Відгуки — EnglishStart</title>
+<meta name="description" content="Залиште відгук або питання про навчання на сайті EnglishStart." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти до основного контенту</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Основна навігація">
+    <a class="logo" href="index.html">
+      <svg class="crest" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="16" cy="16" r="14.5" stroke="currentColor" stroke-width="1"/>
+        <path d="M16 11.2c-1.9-1.7-4.4-2.4-7-2.2v9.8c2.6-.2 5.1.5 7 2.2 1.9-1.7 4.4-2.4 7-2.2V9c-2.6-.2-5.1.5-7 2.2z" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M16 11.2v9.8" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      EnglishStart
+    </a>
+    <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lessons.html">Уроки</a></li>
+      <li><a href="vocabulary.html">Словник</a></li>
+      <li><a href="tests.html">Тест</a></li>
+      <li><a href="forum.html">Відгуки</a></li>
+      <li><a href="about.html">Про сайт</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="container">
+    <section>
+      <h1 class="section-title">Відгуки та запитання</h1>
+      <p class="section-lead">Залиште своє ім'я та повідомлення — наприклад, враження від уроків чи запитання для інших учнів.</p>
+
+      <form class="feedback-form" id="feedbackForm">
+        <div>
+          <label for="nameInput">Ваше ім'я</label>
+          <input type="text" id="nameInput" name="name" maxlength="40" required />
+        </div>
+        <div>
+          <label for="messageInput">Повідомлення</label>
+          <textarea id="messageInput" name="message" maxlength="500" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-ink">Залишити відгук</button>
+        <p class="notice">Повідомлення зберігаються лише у вашому браузері (localStorage). Це демонстраційна дошка відгуків без спільного сервера — вона не показує коментарі інших відвідувачів сайту.</p>
+      </form>
+
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <!-- filled in by js/forum.js -->
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EnglishStart — навчальний проєкт для практичної роботи. Розміщено на GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/forum.js"></script>
+</body>
+</html>
